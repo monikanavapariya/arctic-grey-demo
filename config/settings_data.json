@@ -150,7 +150,7 @@
         "settings": {
           "header_wishlist_icon": true,
           "wishlist_page_path": "/apps/wishspark",
-          "collection_grid_enabled": false
+          "collection_grid_enabled": true
         }
       }
     },
