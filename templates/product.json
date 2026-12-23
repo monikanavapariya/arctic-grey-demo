@@ -54,12 +54,6 @@
           "settings": {
             "share_label": "Share"
           }
-        },
-        "wishspark_wishlist_button_gBFGk7": {
-          "type": "shopify://apps/wishspark/blocks/wishlist-button/01a1f76c-c063-7a4d-93b4-1d2f7b36e068",
-          "settings": {
-            "button_label": "Add to wishlist"
-          }
         }
       },
       "block_order": [
@@ -70,8 +64,7 @@
         "quantity_selector",
         "buy_buttons",
         "description",
-        "share",
-        "wishspark_wishlist_button_gBFGk7"
+        "share"
       ],
       "settings": {
         "enable_sticky_info": true,
