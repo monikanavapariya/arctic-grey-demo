@@ -146,11 +146,11 @@
     "blocks": {
       "14534695111186924301": {
         "type": "shopify://apps/wishspark/blocks/wishspark-embed/01a1f76c-c063-7a4d-93b4-1d2f7b36e068",
-        "disabled": true,
+        "disabled": false,
         "settings": {
-          "header_wishlist_icon": false,
+          "header_wishlist_icon": true,
           "wishlist_page_path": "/apps/wishspark",
-          "collection_grid_enabled": false
+          "collection_grid_enabled": true
         }
       }
     },
